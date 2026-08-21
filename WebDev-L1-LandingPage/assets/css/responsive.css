@@ -254,10 +254,10 @@ MAX-WIDTH: 425px
 
 /* 
 ====================
-MAX-WIDTH: 340px
+MAX-WIDTH: 400px
 ====================
 */
-@media only screen and (max-width: 390px) {
+@media only screen and (max-width: 400px) {
   .oasis-header-section .nav-actions a {
     display: none;
   }
