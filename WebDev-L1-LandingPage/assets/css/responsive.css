@@ -193,6 +193,10 @@ MAX-WIDTH: 575px
     font-size: 35px;
   }
 
+  .logo img {
+    width: 150px;
+  }
+
   .oasis-header-section .nav-actions {
     gap: 15px;
   }
