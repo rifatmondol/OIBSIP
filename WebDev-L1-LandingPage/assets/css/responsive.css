@@ -1,0 +1,260 @@
+/* Responsive Breakpoints & Mobile Menu */
+/* 
+====================
+MIN-WIDTH: 1401px
+====================
+*/
+@media only screen and (min-width: 1401px) {
+  .oasis-custom-padding-left {
+    padding-left: calc((100% - 1360px) / 2) !important;
+  }
+}
+
+/* 
+====================
+MAX-WIDTH: 1024px
+====================
+*/
+@media only screen and (max-width: 1024px) {
+  .section-header {
+    margin-bottom: 40px;
+  }
+  .section-header h2 {
+    font-size: 40px;
+  }
+
+  /* Services styling */
+  .oasis-service-section .service-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  /* Testimonials styling */
+  .oasis-testimonial-section .testimonial-card {
+    padding: 30px;
+  }
+}
+
+/* 
+====================
+MAX-WIDTH: 880px
+====================
+*/
+@media only screen and (max-width: 880px) {
+  section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  /* Start Header css */
+  .mobile-menu-toggle {
+    display: block;
+  }
+  .oasis-header-section .nav-links {
+    position: absolute;
+    top: 90%;
+    left: 0;
+    width: 100%;
+    background-color: var(--mint-white-pure);
+    border-bottom: 1px solid var(--border-subtle);
+    box-shadow: 0 15px 30px rgba(14, 29, 20, 0.08);
+    opacity: 0;
+    visibility: hidden;
+    padding: 24px 32px;
+    transition: top 0.3s;
+    pointer-events: none;
+  }
+  .oasis-header-section .nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    top: 100%;
+    pointer-events: auto;
+  }
+  .oasis-header-section .nav-links ul.main-menu {
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-start;
+  }
+  .oasis-header-section .nav-links ul.main-menu li {
+    width: 100%;
+  }
+  .oasis-header-section .nav-links ul.main-menu li a {
+    justify-content: space-between;
+  }
+  .oasis-header-section .nav-links ul.main-menu li:hover i {
+    transform: inherit;
+  }
+  .oasis-header-section .nav-links ul.main-menu li ul.sub-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    box-shadow: none;
+    border: none;
+    background: transparent;
+    width: 100%;
+    padding: 0;
+  }
+  /* End header css */
+
+  /* start body css */
+  .hero-buttons,
+  .cta-actions,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  /* Banner / Hero */
+  .oasis-hero-section {
+    padding: 80px 20px 60px 20px;
+  }
+  .oasis-hero-section .hero-content {
+    width: 100%;
+    padding: 50px 0px 0px;
+  }
+  .oasis-hero-section .hero-content h1 {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 600px;
+  }
+  .oasis-hero-section .hero-stats {
+    padding-top: 10px;
+  }
+  .oasis-hero-section .hero-image {
+    width: 100%;
+    border-radius: 20px 20px 20px 120px;
+  }
+  .oasis-hero-section .hero-wrapper {
+    gap: 40px;
+    flex-direction: column;
+    text-align: center;
+  }
+  .oasis-hero-section .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .oasis-hero-section .hero-buttons {
+    margin-bottom: 25px;
+  }
+
+  /* partner css */
+  .oasis-partners-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .oasis-partners-section .partners-grid {
+    gap: 70px;
+  }
+  .oasis-partners-section .partner-item i {
+    font-size: 45px;
+  }
+
+  /* about us css */
+  .oasis-about-section .about-wrapper {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .oasis-about-section .about-image .img {
+    height: 100%;
+  }
+
+  /* cta css */
+  .oasis-cta-section .cta-banner {
+    padding: 60px 20px;
+  }
+  /* End body css */
+
+  /* start footer css */
+  footer.oasis-footer-section {
+    padding-top: 60px;
+    padding-bottom: 40px;
+  }
+
+  footer.oasis-footer-section .footer-wrapper {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  footer.oasis-footer-section .footer-item h4 {
+    margin-bottom: 5px;
+  }
+  footer.oasis-footer-section .footer-bottom {
+    margin-top: 40px;
+  }
+  /* end footer css */
+}
+
+/* 
+====================
+MAX-WIDTH: 575px
+====================
+*/
+@media only screen and (max-width: 575px) {
+  .section-header h2 {
+    font-size: 35px;
+  }
+
+  .oasis-header-section .nav-actions {
+    gap: 15px;
+  }
+
+  /* partner css */
+  .oasis-partners-section .partners-grid {
+    gap: 50px;
+    animation: loop 20s linear infinite;
+  }
+
+  /* Services styling  */
+  .oasis-service-section .service-wrapper {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+  }
+
+  /* Testimonials css */
+  .oasis-testimonial-section .testimonial-wrapper {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+  }
+
+  /* CTA css*/
+  .oasis-cta-section .cta-actions {
+    flex-direction: column;
+  }
+
+  /* footer css */
+  footer.oasis-footer-section .footer-links {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+}
+
+/* 
+====================
+MAX-WIDTH: 425px
+====================
+*/
+@media only screen and (max-width: 425px) {
+  .section-header h2 {
+    font-size: 29px;
+  }
+  .oasis-hero-section .hero-buttons {
+    flex-direction: column;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .oasis-hero-section .hero-content h1 {
+    font-size: clamp(36px, 4.5vw, 64px);
+  }
+}
+
+/* 
+====================
+MAX-WIDTH: 340px
+====================
+*/
+@media only screen and (max-width: 360px) {
+  .oasis-header-section .nav-actions a {
+    display: none;
+  }
+}
