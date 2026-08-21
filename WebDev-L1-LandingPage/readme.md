@@ -35,6 +35,7 @@ stratix/
 │   │   ├── style.css
 │   │   └── responsive.css
 │   └── images/
+│   └── svg/
 └── README.md
 ```
 
