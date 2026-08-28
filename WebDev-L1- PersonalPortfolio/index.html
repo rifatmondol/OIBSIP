@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of Alex Carter, Frontend Developer"
+    />
+    <title>Alex Carter | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/vendor/css/style.css" />
+    <link rel="stylesheet" href="assets/vendor/css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="oasis-header-section padding-x">
+      <div class="container">
+        <div class="oasis-header-wrapper">
+          <a class="oasis-header-brand" href="index.html">
+            <span class="oasis-header-brand-mark">AC</span>
+            <span>Alex Carter</span>
+          </a>
+          <button
+            class="oasis-header-mobile-menu-toggle"
+            id="menu"
+            aria-label="Open navigation"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
+          <nav class="oasis-header-main-menu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li>
+                <a href="#contact" class="oasis-header-nav-cta">Contact</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <div class="oasis-mobile-menu">
+      <nav class="oasis-header-main-menu" id="navLinks">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="oasis-header-nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div
+      class="oasis-header-menu-overlay"
+      id="menuOverlay"
+      aria-hidden="true"
+    ></div>
+
+    <main>
+      <section class="oasis-hero-section padding-y padding-x" id="home">
+        <div class="container">
+          <div class="oasis-hero-wrapper">
+            <div class="oasis-hero-content">
+              <p class="oasis-eyebrow">Hello, I'm</p>
+              <h1>Alex <span>Carter</span></h1>
+              <p>
+                I build practical websites that are easy to use, responsive on
+                smaller screens, and straightforward to maintain.
+              </p>
+              <div class="oasis-hero-buttons">
+                <a
+                  href="#projects"
+                  class="oasis-hero-btn oasis-hero-btn-primary"
+                  >View My Projects <i class="fas fa-arrow-right"></i
+                ></a>
+                <a href="#contact" class="oasis-hero-btn">Let's Talk</a>
+              </div>
+              <div class="oasis-hero-socials">
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  aria-label="GitHub"
+                  ><i class="fab fa-github"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a href="mailto:alex@example.com" aria-label="Email"
+                  ><i class="fas fa-envelope"></i
+                ></a>
+              </div>
+            </div>
+            <div class="oasis-hero-portrait-wrap">
+              <img
+                class="oasis-hero-img"
+                src="assets/images/user-photo.webp"
+                alt="Alex Carter professional profile"
+              />
+              <div class="oasis-hero-badge">
+                <strong>2+ Years</strong>Frontend Developer
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="oasis-about-section padding-bottom padding-x" id="about">
+        <div class="container">
+          <div class="oasis-about-grid">
+            <div class="oasis-about-card">
+              <i class="fas fa-code"></i>
+              <h3>Building for the web.</h3>
+              <p>
+                Design-minded development with a focus on responsive layouts,
+                reusable components and smooth user experiences.
+              </p>
+            </div>
+            <div class="oasis-about-copy">
+              <p class="oasis-eyebrow">About Me</p>
+              <h2 class="oasis-section-title">A little about how I work.</h2>
+              <p>
+                I’m Alex Carter, a frontend developer who enjoys turning layouts
+                into working websites. I pay attention to spacing, typography
+                and responsive behavior, while keeping the underlying HTML, CSS
+                and JavaScript simple.
+              </p>
+              <p>
+                Outside of individual pages, I like experimenting with small
+                interface ideas and finding simpler ways to solve common
+                frontend problems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="oasis-skills-section padding-y padding-x bg-color"
+        id="skills"
+      >
+        <div class="container">
+          <p class="oasis-eyebrow">What I Work With</p>
+          <h2 class="oasis-section-title">Technical Skills</h2>
+          <p class="oasis-section-copy">
+            The tools I’m most comfortable using for day-to-day frontend work.
+          </p>
+          <div class="oasis-skills-grid">
+            <div class="oasis-skills-card">
+              <div class="oasis-skills-top">
+                <b><i class="fab fa-html5"></i> HTML5</b><span>95%</span>
+              </div>
+              <div class="oasis-skills-bar">
+                <span style="width: 95%"></span>
+              </div>
+            </div>
+            <div class="oasis-skills-card">
+              <div class="oasis-skills-top">
+                <b><i class="fab fa-css3-alt"></i> CSS3</b><span>90%</span>
+              </div>
+              <div class="oasis-skills-bar">
+                <span style="width: 90%"></span>
+              </div>
+            </div>
+            <div class="oasis-skills-card">
+              <div class="oasis-skills-top">
+                <b><i class="fab fa-js"></i> JavaScript</b><span>85%</span>
+              </div>
+              <div class="oasis-skills-bar">
+                <span style="width: 85%"></span>
+              </div>
+            </div>
+            <div class="oasis-skills-card">
+              <div class="oasis-skills-top">
+                <b><i class="fab fa-react"></i> React</b><span>80%</span>
+              </div>
+              <div class="oasis-skills-bar">
+                <span style="width: 80%"></span>
+              </div>
+            </div>
+            <div class="oasis-skills-card">
+              <div class="oasis-skills-top">
+                <b><i class="fab fa-vuejs"></i> Vue.js</b><span>75%</span>
+              </div>
+              <div class="oasis-skills-bar">
+                <span style="width: 75%"></span>
+              </div>
+            </div>
+            <div class="oasis-skills-card">
+              <div class="oasis-skills-top">
+                <b><i class="fab fa-git-alt"></i> Git & GitHub</b
+                ><span>85%</span>
+              </div>
+              <div class="oasis-skills-bar">
+                <span style="width: 85%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="oasis-projects-section padding-y padding-x" id="projects">
+        <div class="container">
+          <p class="oasis-eyebrow">Selected Work</p>
+          <h2 class="oasis-section-title">Featured Projects</h2>
+          <p class="oasis-section-copy">
+            A few example pieces showing the type of interfaces I like to build.
+          </p>
+          <div class="oasis-projects-grid">
+            <article class="oasis-projects-card">
+              <div class="oasis-projects-img">
+                <img
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+                  alt="Campus Connect project preview"
+                />
+              </div>
+              <div class="oasis-projects-body">
+                <div class="oasis-projects-description">
+                  <span class="oasis-projects-number">PROJECT 01</span>
+                  <h3>Campus Connect</h3>
+                  <p>
+                    A school-focused website with separate content areas, a
+                    straightforward menu and layouts that stay usable on phones.
+                  </p>
+                </div>
+                <div class="oasis-projects-links">
+                  <a href="https://github.com/" target="_blank"
+                    >GitHub <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                  <a href="#" onclick="return false;"
+                    >Live Preview
+                    <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="oasis-projects-card">
+              <div class="oasis-projects-img">
+                <img
+                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+                  alt="Jolt Consulting project preview"
+                />
+              </div>
+              <div class="oasis-projects-body">
+                <div class="oasis-projects-description">
+                  <span class="oasis-projects-number">PROJECT 02</span>
+                  <h3>Jolt Consulting</h3>
+                  <p>
+                    A business landing page arranged around services, supporting
+                    information and clear calls to action.
+                  </p>
+                </div>
+
+                <div class="oasis-projects-links">
+                  <a href="https://github.com/" target="_blank"
+                    >GitHub <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                  <a href="#" onclick="return false;"
+                    >Live Preview
+                    <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="oasis-projects-card">
+              <div class="oasis-projects-img">
+                <img
+                  src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
+                  alt="Travel Experience project preview"
+                />
+              </div>
+              <div class="oasis-projects-body">
+                <div class="oasis-projects-description">
+                  <span class="oasis-projects-number">PROJECT 03</span>
+                  <h3>Travel Experience</h3>
+                  <p>
+                    A simple travel interface for presenting destinations and
+                    service information without making the page feel crowded.
+                  </p>
+                </div>
+
+                <div class="oasis-projects-links">
+                  <a href="https://github.com/" target="_blank"
+                    >GitHub <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                  <a href="#" onclick="return false;"
+                    >Live Preview
+                    <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="oasis-projects-card">
+              <div class="oasis-projects-img">
+                <img
+                  src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80"
+                  alt="Wellness Website project preview"
+                />
+              </div>
+              <div class="oasis-projects-body">
+                <div class="oasis-projects-description">
+                  <span class="oasis-projects-number">PROJECT 04</span>
+                  <h3>Wellness Website</h3>
+                  <p>
+                    A service website concept with readable sections, clear
+                    contact points and a layout that adapts to different
+                    screens.
+                  </p>
+                </div>
+
+                <div class="oasis-projects-links">
+                  <a href="https://github.com/" target="_blank"
+                    >GitHub <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                  <a href="#" onclick="return false;"
+                    >Live Preview
+                    <i class="fas fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="oasis-contact-section padding-bottom padding-x"
+        id="contact"
+      >
+        <div class="container">
+          <div class="oasis-contact-box">
+            <div>
+              <p class="oasis-eyebrow">Get In Touch</p>
+              <h2 class="oasis-section-title">Have something in mind?</h2>
+              <p class="oasis-section-copy">
+                If you have a website idea or simply want to discuss a project,
+                you can reach me through the details below.
+              </p>
+              <div class="oasis-contact-socials">
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  aria-label="GitHub"
+                  ><i class="fab fa-github"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a href="mailto:alex@example.com" aria-label="Email"
+                  ><i class="fas fa-envelope"></i
+                ></a>
+              </div>
+            </div>
+            <div class="oasis-contact-details">
+              <div class="oasis-contact-item">
+                <i class="fas fa-user"></i>
+                <div><span>Name</span><strong>Alex Carter</strong></div>
+              </div>
+              <div class="oasis-contact-item">
+                <i class="fas fa-envelope"></i>
+                <div><span>Email</span><strong>alex@example.com</strong></div>
+              </div>
+              <div class="oasis-contact-item">
+                <i class="fab fa-github"></i>
+                <div>
+                  <span>GitHub</span><strong>github.com/username</strong>
+                </div>
+              </div>
+              <div class="oasis-contact-item">
+                <i class="fab fa-linkedin-in"></i>
+                <div>
+                  <span>LinkedIn</span><strong>linkedin.com/in/username</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="oasis-footer-section">
+      <div class="container">© 2026 Alex Carter · Personal Portfolio</div>
+    </footer>
+
+    <script src="assets/vendor/js/main.js"></script>
+  </body>
+</html>

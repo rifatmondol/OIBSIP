@@ -1,0 +1,599 @@
+:root {
+  --primary-font: "Crimson Pro", Georgia, serif;
+  --secondary-font: "Manrope", sans-serif;
+  --primary-color: #101249;
+  --secondary-color: #ff5316;
+  --bg-color: #f6f7fa;
+  --white-color: #fff;
+  --text-color: #202938;
+  --light-gray: #707887;
+  --accent-color: #ff5316;
+  --border-color: #e4e7ec;
+  --soft-color: #eef0f4;
+  --box-shadow: 0 18px 45px rgba(32, 41, 56, 0.09);
+  --border-radius: 8px;
+  --transition-3s: 0.3s ease all;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--secondary-font);
+  background: var(--white-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-3s);
+  font-family: var(--secondary-font);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--primary-font);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6em;
+}
+
+p + p:last-child {
+  margin-bottom: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.padding-y {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  scroll-margin-top: 80px;
+}
+.padding-top {
+  padding-top: 100px;
+  scroll-margin-top: 80px;
+}
+.padding-bottom {
+  padding-bottom: 100px;
+  scroll-margin-top: 80px;
+}
+.padding-x {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+body.oasis-header-menu-open {
+  overflow: hidden;
+}
+
+/* Base Layout Classes per Section */
+.bg-color {
+  background-color: var(--bg-color);
+}
+
+/* Base Typography Classes per Section */
+.oasis-eyebrow {
+  color: var(--light-gray);
+  text-transform: uppercase;
+  letter-spacing: 2.8px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.oasis-section-title {
+  position: relative;
+  padding-left: 16px;
+  font-size: clamp(36px, 5vw, 52px);
+  line-height: 1.05;
+  letter-spacing: -0.8px;
+  margin-bottom: 16px;
+}
+
+.oasis-section-title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  bottom: 5px;
+  width: 3px;
+  background: var(--accent-color);
+  border-radius: 3px;
+}
+
+.oasis-section-copy {
+  color: var(--light-gray);
+  max-width: 650px;
+  font-size: 16px;
+}
+
+/* Header */
+.oasis-header-section {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  box-shadow: 0px 0px 60px 0px #00000008;
+}
+.oasis-header-wrapper {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.oasis-header-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 700;
+}
+.oasis-header-brand-mark {
+  width: 41px;
+  height: 41px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--border-radius);
+  color: var(--white-color);
+  background: var(--primary-color);
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+.oasis-header-main-menu ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+.oasis-header-main-menu a {
+  color: var(--light-gray);
+  font-size: 17px;
+}
+.oasis-header-main-menu a:hover {
+  color: var(--primary-color);
+}
+.oasis-header-main-menu .oasis-header-nav-cta {
+  color: var(--white-color);
+  background: var(--primary-color);
+  padding: 8px 18px;
+  border-radius: var(--border-radius);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.oasis-header-main-menu .oasis-header-nav-cta:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%);
+  transition: var(--transition-3s);
+  z-index: -1;
+  background: var(--secondary-color);
+}
+.oasis-header-main-menu .oasis-header-nav-cta:hover {
+  color: var(--white-color);
+}
+.oasis-header-main-menu .oasis-header-nav-cta:hover:before {
+  transform: translateX(0%);
+}
+
+.oasis-header-mobile-menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background: var(--white-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
+.oasis-header-mobile-menu-toggle i {
+  transition: var(--transition-3s);
+}
+.oasis-header-mobile-menu-toggle.active i {
+  transform: rotate(90deg);
+}
+
+/* Hero */
+.oasis-hero-section {
+  padding-top: 88px;
+}
+.oasis-hero-wrapper {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 72px;
+  align-items: center;
+}
+.oasis-hero-content h1 {
+  font-size: clamp(52px, 7vw, 82px);
+  line-height: 0.94;
+  letter-spacing: -2.2px;
+  margin: 8px 0 22px;
+}
+.oasis-hero-content h1 span {
+  color: var(--accent-color);
+}
+.oasis-hero-content p:not(.oasis-eyebrow) {
+  max-width: 650px;
+  color: var(--light-gray);
+  font-size: 18px;
+}
+
+.oasis-hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+.oasis-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 21px;
+  border-radius: var(--border-radius);
+  background: var(--bg-color);
+  font-size: 17px;
+  transition: var(--transition-3s);
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+.oasis-hero-btn i {
+  font-size: 15px;
+  top: 1px;
+  position: relative;
+  transform: rotate(-45deg);
+  transition: var(--transition-3s);
+}
+.oasis-hero-btn:hover i {
+  transform: rotate(0deg);
+}
+.oasis-hero-btn:hover {
+  color: var(--white-color);
+}
+.oasis-hero-btn:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%);
+  transition: var(--transition-3s);
+  z-index: -1;
+  background: var(--primary-color);
+}
+.oasis-hero-btn-primary:before {
+  background: var(--accent-color);
+}
+.oasis-hero-btn:hover:before {
+  transform: translateX(0%);
+}
+
+.oasis-hero-btn-primary {
+  color: var(--white-color);
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.oasis-hero-socials {
+  display: flex;
+  gap: 11px;
+  margin-top: 25px;
+}
+.oasis-hero-buttons .oasis-hero-socials a,
+.oasis-hero-socials a {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  background: var(--white-color);
+  color: var(--light-gray);
+  transition: var(--transition-3s);
+}
+.oasis-hero-socials a:hover {
+  color: var(--primary-color);
+}
+
+.oasis-hero-portrait-wrap {
+  position: relative;
+  justify-self: end;
+}
+.oasis-hero-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 9px solid var(--white-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+.oasis-hero-badge {
+  position: absolute;
+  right: -24px;
+  bottom: 28px;
+  padding: 15px 19px;
+  border-radius: var(--border-radius);
+  background: var(--white-color);
+  box-shadow: var(--box-shadow);
+  font-size: 16px;
+}
+.oasis-hero-badge strong {
+  display: block;
+  color: var(--primary-color);
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+/* About */
+.oasis-about-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 70px;
+  align-items: start;
+}
+.oasis-about-card {
+  padding: 34px;
+  border-radius: var(--border-radius);
+  background: var(--primary-color);
+  color: var(--white-color);
+  box-shadow: var(--box-shadow);
+}
+.oasis-about-card i {
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+.oasis-about-card h3 {
+  font-size: 30px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+.oasis-about-card p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 17px;
+}
+.oasis-about-copy p:not(.oasis-eyebrow) {
+  color: var(--light-gray);
+  margin-bottom: 18px;
+}
+.oasis-about-copy p:not(.oasis-eyebrow) + p:last-child {
+  margin-bottom: 0;
+}
+
+/* Skills */
+.oasis-skills-grid {
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.oasis-skills-card {
+  padding: 21px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background: var(--white-color);
+  box-shadow: 0 8px 24px rgba(32, 41, 56, 0.045);
+}
+.oasis-skills-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+.oasis-skills-top b {
+  font-size: 17px;
+}
+.oasis-skills-top i {
+  color: var(--primary-color);
+  margin-right: 7px;
+}
+.oasis-skills-top span {
+  color: var(--light-gray);
+  font-size: 14px;
+}
+.oasis-skills-bar {
+  height: 5px;
+  background: var(--soft-color);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.oasis-skills-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--primary-color);
+}
+
+/* Projects */
+.oasis-projects-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+.oasis-projects-card {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background: var(--white-color);
+  box-shadow: 0 10px 28px rgba(32, 41, 56, 0.055);
+  transition: var(--transition-3s);
+  display: flex;
+  flex-direction: column;
+}
+.oasis-projects-card:hover {
+  box-shadow: var(--box-shadow);
+}
+
+.oasis-projects-img {
+  height: 320px;
+  overflow: hidden;
+  background: var(--soft-color);
+}
+.oasis-projects-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.oasis-projects-card:hover .oasis-projects-img img {
+  transform: scale(1.035);
+}
+.oasis-projects-body {
+  padding: 24px 25px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+.oasis-projects-number {
+  color: var(--accent-color);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.oasis-projects-body h3 {
+  font-size: 28px;
+  line-height: 1.1;
+  margin: 6px 0 8px;
+}
+.oasis-projects-body p {
+  color: var(--light-gray);
+  font-size: 17px;
+}
+.oasis-projects-links {
+  display: flex;
+  gap: 19px;
+  margin-top: 17px;
+}
+.oasis-projects-links a {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.oasis-projects-links a:hover {
+  text-decoration: underline;
+}
+.oasis-projects-links a i {
+  font-size: 12px;
+}
+
+/* Contact */
+.oasis-contact-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 58px;
+  padding: 52px;
+  border-radius: var(--border-radius);
+  background: #202a3b;
+  color: var(--white-color);
+  box-shadow: var(--box-shadow);
+}
+
+.oasis-contact-box .oasis-section-copy {
+  color: #aeb6c3;
+}
+.oasis-contact-details {
+  display: grid;
+  gap: 13px;
+  align-content: center;
+}
+.oasis-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius);
+}
+.oasis-contact-item i {
+  width: 32px;
+  text-align: center;
+  color: var(--accent-color);
+}
+.oasis-contact-item span {
+  display: block;
+  color: #9fa8b6;
+  font-size: 12px;
+}
+.oasis-contact-item strong {
+  font-size: 16px;
+  font-weight: 500;
+}
+.oasis-contact-socials {
+  display: flex;
+  gap: 11px;
+  margin-top: 25px;
+}
+.oasis-contact-box .oasis-contact-socials a {
+  width: 41px;
+  height: 41px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 50%;
+  color: var(--white-color);
+  transition: var(--transition-3s);
+}
+.oasis-contact-box .oasis-contact-socials a:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--white-color);
+}
+
+.oasis-footer-section {
+  padding: 28px 0;
+  color: var(--light-gray);
+  text-align: center;
+  font-size: 15px;
+}
+
+/* Mobile drawer */
+.oasis-header-menu-overlay {
+  position: fixed;
+  z-index: 110;
+  inset: 0;
+  background: rgba(18, 24, 35, 0.42);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: var(--transition-3s);
+}
+.oasis-header-menu-overlay.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
