@@ -221,8 +221,87 @@ body.oasis-header-menu-open {
 .oasis-header-mobile-menu-toggle i {
   transition: var(--transition-3s);
 }
-.oasis-header-mobile-menu-toggle.active i {
-  transform: rotate(90deg);
+
+/* Mobile menu */
+.oasis-mobile-menu {
+  position: fixed;
+  z-index: 120;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: min(300px, 82vw);
+  height: 100dvh;
+  padding: 20px 20px 20px;
+  background: var(--white-color);
+  border-right: 1px solid var(--border-color);
+  box-shadow: 18px 0 45px rgba(24, 34, 48, 0.14);
+  transform: translateX(-105%);
+  visibility: hidden;
+  transition:
+    transform 0.32s cubic-bezier(0.22, 0.61, 0.36, 1),
+    visibility 0.32s ease;
+  overflow-y: auto;
+}
+.oasis-mobile-menu.open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.oasis-mobile-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 32px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 16px;
+}
+
+.oasis-mobile-menu-close {
+  background: transparent;
+  border: none;
+  color: var(--text-color);
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px 8px;
+  line-height: 1;
+  transition: opacity 0.2s ease;
+}
+
+.oasis-mobile-menu-close:hover {
+  opacity: 0.75;
+}
+
+.oasis-mobile-menu .oasis-header-main-menu ul {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+}
+.oasis-mobile-menu .oasis-header-main-menu li {
+  width: 100%;
+}
+.oasis-mobile-menu .oasis-header-main-menu a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 9px 14px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+.oasis-mobile-menu .oasis-header-main-menu a:hover {
+  background: var(--soft-color);
+  color: var(--primary-color);
+  transform: translateX(3px);
+}
+.oasis-mobile-menu .oasis-header-main-menu .oasis-header-nav-cta {
+  margin-top: 12px;
+  justify-content: center;
+  color: #fff;
+}
+.oasis-mobile-menu .oasis-header-main-menu .oasis-header-nav-cta:hover {
+  color: #fff;
+  background: var(--secondary-color);
+  transform: none;
 }
 
 /* Hero */

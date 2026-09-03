@@ -1,0 +1,116 @@
+/* 
+====================
+MIN-WIDTH: 881px
+====================
+*/
+@media only screen and (min-width: 881px) {
+  .oasis-mobile-menu {
+    display: none;
+  }
+}
+/* 
+====================
+MAX-WIDTH: 880px
+====================
+*/
+@media only screen and (max-width: 880px) {
+  .oasis-header-wrapper .oasis-header-main-menu {
+    display: none;
+  }
+  .oasis-header-mobile-menu-toggle {
+    display: grid;
+  }
+
+  /* Hero section */
+  .oasis-hero-section {
+    padding-top: 65px;
+  }
+  .oasis-hero-wrapper,
+  .oasis-about-grid,
+  .oasis-contact-box {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .oasis-hero-portrait-wrap {
+    justify-self: center;
+    order: -1;
+  }
+  .oasis-hero-img {
+    width: min(330px, 82vw);
+  }
+  .oasis-skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 
+====================
+MAX-WIDTH: 575px
+====================
+*/
+@media only screen and (max-width: 575px) {
+  .padding-y {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+  .padding-top {
+    padding-top: 70px;
+  }
+  .padding-bottom {
+    padding-bottom: 70px;
+  }
+  .oasis-section-title {
+    font-size: 33px;
+  }
+
+  /* logo */
+  .oasis-header-brand {
+    font-size: 20px;
+  }
+
+  .oasis-mobile-menu .oasis-header-main-menu a {
+    font-size: 16px;
+  }
+
+  /* Hero */
+  .oasis-hero-content h1 {
+    font-size: clamp(50px, 15vw, 68px);
+  }
+  .oasis-hero-content p:not(.oasis-eyebrow) {
+    font-size: 16px;
+  }
+  .oasis-hero-badge {
+    right: -4px;
+    bottom: 12px;
+  }
+  .oasis-hero-buttons .oasis-hero-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* About, skills, projects */
+  .oasis-about-card {
+    padding: 25px;
+  }
+  .oasis-skills-grid,
+  .oasis-projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .oasis-projects-img {
+    height: 250px;
+  }
+
+  /* Contact */
+  .oasis-contact-box {
+    padding: 30px 21px;
+  }
+
+  .oasis-contact-item {
+    padding: 14px;
+    gap: 10px;
+  }
+  .oasis-contact-item strong {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+}

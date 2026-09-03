@@ -1,0 +1,125 @@
+/* =============================
+   Responsive Breakpoints
+   =============================*/
+
+/* 
+====================
+MAX-WIDTH: 992px
+====================
+*/
+@media only screen and (max-width: 992px) {
+  .oasis-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .oasis-footer-brand-col {
+    grid-column: span 2;
+  }
+}
+
+/* 
+====================
+MAX-WIDTH: 880px
+====================
+*/
+@media only screen and (max-width: 880px) {
+  .padding-y {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    scroll-margin-top: 70px;
+  }
+
+  /* Header */
+  .oasis-header-nav-menu,
+  .oasis-header-actions .oasis-header-btn {
+    display: none;
+  }
+
+  .oasis-header-mobile-menu-toggle {
+    display: block;
+  }
+
+  .oasis-header-section {
+    top: 12px;
+    margin-bottom: 16px;
+  }
+
+  .oasis-header-inner {
+    padding: 9.6px 20px;
+  }
+}
+
+/* 
+====================
+MAX-WIDTH: 575px
+====================
+*/
+@media only screen and (max-width: 575px) {
+  .oasis-converter-box {
+    padding: 24px 20px;
+  }
+
+  .oasis-eyebrow {
+    font-size: 11px;
+  }
+
+  .oasis-section-title {
+    font-size: 28px;
+  }
+
+  .oasis-section-copy {
+    font-size: 15px;
+  }
+
+  .oasis-form-input,
+  .oasis-form-select {
+    padding: 10px 15px;
+  }
+  /* Stack results */
+  .oasis-results-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .oasis-result-card {
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+  }
+  .oasis-result-card strong {
+    font-size: 16px;
+  }
+
+  .oasis-result-card span {
+    margin-bottom: 0;
+  }
+
+  /* Footer */
+  .oasis-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .oasis-footer-brand-col {
+    grid-column: span 1;
+  }
+
+  .oasis-footer-modern {
+    padding-top: 48px;
+    margin-top: 48px;
+  }
+}
+
+/* Extra Small Screens (<= 380px) */
+@media only screen and (max-width: 380px) {
+  .oasis-mobile-menu {
+    width: 100%;
+  }
+
+  .oasis-brand-text {
+    font-size: 15px;
+  }
+}

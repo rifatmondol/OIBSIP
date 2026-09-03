@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive Temperature Converter Tool across Celsius, Fahrenheit, and Kelvin."
+    />
+    <title>Temperature Converter | TempConvert</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/vendor/css/style.css" />
+    <link rel="stylesheet" href="assets/vendor/css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- Header Section -->
+    <header class="oasis-header-section padding-x">
+      <div class="container">
+        <div class="oasis-header-inner">
+          <a class="oasis-brand" href="index.html">
+            <span class="oasis-brand-badge">
+              <i class="fas fa-temperature-high"></i>
+            </span>
+            <span class="oasis-brand-text">TempConvert</span>
+          </a>
+
+          <nav class="oasis-header-nav-menu">
+            <ul>
+              <li><a href="#converter-section">Converter</a></li>
+              <li><a href="#about-tool">How It Works</a></li>
+              <li><a href="#formulas">Formulas</a></li>
+            </ul>
+          </nav>
+
+          <div class="oasis-header-actions">
+            <a href="#converter-section" class="oasis-header-btn"
+              >Start Converting</a
+            >
+            <button
+              class="oasis-header-mobile-menu-toggle"
+              id="menu"
+              aria-label="Open navigation"
+            >
+              <i class="fas fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="oasis-mobile-menu" id="mobileMenu">
+      <div class="oasis-mobile-menu-header">
+        <a class="oasis-brand" href="index.html">
+          <span class="oasis-brand-badge">
+            <i class="fas fa-temperature-high"></i>
+          </span>
+          <span class="oasis-brand-text">TempConvert</span>
+        </a>
+        <button
+          class="oasis-mobile-menu-close"
+          id="menuClose"
+          aria-label="Close navigation"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav id="navLinks">
+        <ul>
+          <li><a href="#converter-section">Converter</a></li>
+          <li><a href="#about-tool">How It Works</a></li>
+          <li><a href="#formulas">Formulas</a></li>
+        </ul>
+
+        <a href="#converter-section" class="oasis-header-btn"
+          >Start Converting</a
+        >
+      </nav>
+    </div>
+    <div
+      class="oasis-header-menu-overlay"
+      id="menuOverlay"
+      aria-hidden="true"
+    ></div>
+
+    <!-- Start Convert form section -->
+    <section
+      id="converter-section"
+      class="oasis-converter-section padding-y padding-x"
+    >
+      <div class="container">
+        <div class="oasis-converter-box">
+          <div class="oasis-converter-header">
+            <p class="oasis-eyebrow">Interactive Tool</p>
+            <h1 class="oasis-section-title">
+              Temperature <span>Converter</span>
+            </h1>
+            <p class="oasis-section-copy">
+              Convert values across Celsius, Fahrenheit, and Kelvin in real-time
+              with automatic safety checks.
+            </p>
+          </div>
+
+          <form class="oasis-converter-form" id="tempForm" novalidate>
+            <div class="oasis-form-group">
+              <label for="tempInput" class="oasis-form-label"
+                >Temperature Value</label
+              >
+              <input
+                type="text"
+                id="tempInput"
+                class="oasis-form-input"
+                placeholder="e.g. 25"
+                required
+              />
+            </div>
+
+            <div class="oasis-form-group">
+              <label for="unitSelect" class="oasis-form-label"
+                >Input Unit</label
+              >
+              <select id="unitSelect" class="oasis-form-select">
+                <option value="C">Celsius (°C)</option>
+                <option value="F">Fahrenheit (°F)</option>
+                <option value="K">Kelvin (K)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="oasis-hero-btn oasis-hero-btn-primary">
+              Convert Value <i class="fas fa-calculator"></i>
+            </button>
+          </form>
+
+          <div
+            class="oasis-error-message"
+            id="errorMessage"
+            role="alert"
+            style="display: none"
+          ></div>
+
+          <div
+            class="oasis-results-grid"
+            id="resultsGrid"
+            style="display: none"
+          >
+            <div class="oasis-result-card">
+              <span>Celsius</span>
+              <strong id="resCelsius">--</strong>
+            </div>
+            <div class="oasis-result-card">
+              <span>Fahrenheit</span>
+              <strong id="resFahrenheit">--</strong>
+            </div>
+            <div class="oasis-result-card">
+              <span>Kelvin</span>
+              <strong id="resKelvin">--</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Convert form section -->
+
+    <!-- Footer -->
+    <footer class="oasis-footer-modern">
+      <div class="container padding-x">
+        <div class="oasis-footer-grid">
+          <div class="oasis-footer-brand-col">
+            <a class="oasis-brand light" href="index.html">
+              <span class="oasis-brand-badge">
+                <i class="fas fa-temperature-high"></i>
+              </span>
+              <span class="oasis-brand-text">Temp<b>Convert</b></span>
+            </a>
+            <p class="oasis-footer-desc">
+              A fast, reliable utility to seamlessly calculate temperatures
+              across Celsius, Fahrenheit, and Kelvin in real-time.
+            </p>
+          </div>
+
+          <div class="oasis-footer-links-col">
+            <h4>Supported Units</h4>
+            <ul>
+              <li><a href="#converter-section">Celsius (°C)</a></li>
+              <li><a href="#converter-section">Fahrenheit (°F)</a></li>
+              <li><a href="#converter-section">Kelvin (K)</a></li>
+            </ul>
+          </div>
+
+          <div class="oasis-footer-social-col">
+            <h4>Project Info</h4>
+            <div class="oasis-footer-socials">
+              <a
+                href="https://github.com/"
+                target="_blank"
+                aria-label="GitHub Repository"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a href="#" aria-label="Documentation"
+                ><i class="fas fa-book"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="oasis-footer-bottom">
+          <p>© 2026 TempConvert. Built for fast and accurate calculations.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/vendor/js/main.js"></script>
+  </body>
+</html>
