@@ -28,7 +28,7 @@ A modern and responsive digital agency website built with **HTML, CSS, and JavaS
 ## 📁 Structure
 
 ```text
-stratix/
+WebDev-L1-LandingPage/
 ├── index.html
 ├── assets/
 │   ├── css/

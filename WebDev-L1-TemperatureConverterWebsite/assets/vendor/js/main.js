@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
           : value - 273.15;
 
     if (c < -273.15) {
-      error.textContent = "Kelvin cannot be below absolute zero.";
+      error.textContent = "Temperature cannot be below absolute zero.";
       error.style.display = "block";
       results.style.display = "none";
       return;

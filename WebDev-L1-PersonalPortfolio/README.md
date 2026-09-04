@@ -30,7 +30,7 @@ A modern and responsive personal portfolio website built with **HTML, CSS, and J
 ## 📁 Structure
 
 ```text
-portfolio/
+WebDev-L1-PersonalPortfolio/
 
 ├── index.html
 ├── assets/

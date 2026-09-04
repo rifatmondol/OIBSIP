@@ -28,7 +28,7 @@ A modern and responsive temperature converter tool built with **HTML, CSS, and J
 ## 📁 Structure
 
 ```text
-tempconvert/
+WebDev-L1-TemperatureConverterWebsite/
 
 ├── index.html
 ├── assets/
